@@ -1,0 +1,2 @@
+Welcome to the news wiki!
+Fresherjob.co.in is dedicated to bridging the gap between fresh graduates and their first job. Our platform offers a wide range of job listings, from entry-level positions to internships, across various industries. Whether you're a recent graduate or someone looking to begin your career, Fresherjob.co.in provides the resources, guidance, and tools you need to succeed in the job market. Join our community and take the first step toward your dream job today
